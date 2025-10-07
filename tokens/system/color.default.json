@@ -1,0 +1,75 @@
+{
+  "color": {
+    "system": {
+      "background": {
+        "primary": { "value": "{color.reference.white}", "type": "color" },
+        "secondary": { "value": "{color.reference.gray.50}", "type": "color" },
+        "surface": { "value": "{color.reference.white}", "type": "color" },
+        "overlay": { "value": "rgba(0, 0, 0, 0.5)", "type": "color" }
+      },
+      "text": {
+        "primary": { "value": "{color.reference.gray.900}", "type": "color" },
+        "secondary": { "value": "{color.reference.gray.600}", "type": "color" },
+        "tertiary": { "value": "{color.reference.gray.400}", "type": "color" },
+        "inverse": { "value": "{color.reference.white}", "type": "color" },
+        "disabled": { "value": "{color.reference.gray.300}", "type": "color" }
+      },
+      "border": {
+        "primary": { "value": "{color.reference.gray.200}", "type": "color" },
+        "secondary": { "value": "{color.reference.gray.100}", "type": "color" },
+        "focus": { "value": "{color.reference.blue.500}", "type": "color" },
+        "error": { "value": "{color.reference.red.500}", "type": "color" }
+      },
+      "action": {
+        "primary": {
+          "default": { "value": "{color.reference.blue.600}", "type": "color" },
+          "hover": { "value": "{color.reference.blue.700}", "type": "color" },
+          "active": { "value": "{color.reference.blue.800}", "type": "color" },
+          "disabled": { "value": "{color.reference.gray.300}", "type": "color" }
+        },
+        "secondary": {
+          "default": { "value": "{color.reference.gray.600}", "type": "color" },
+          "hover": { "value": "{color.reference.gray.700}", "type": "color" },
+          "active": { "value": "{color.reference.gray.800}", "type": "color" }
+        },
+        "success": {
+          "default": { "value": "{color.reference.green.600}", "type": "color" },
+          "hover": { "value": "{color.reference.green.700}", "type": "color" },
+          "active": { "value": "{color.reference.green.800}", "type": "color" }
+        },
+        "danger": {
+          "default": { "value": "{color.reference.red.600}", "type": "color" },
+          "hover": { "value": "{color.reference.red.700}", "type": "color" },
+          "active": { "value": "{color.reference.red.800}", "type": "color" }
+        },
+        "warning": {
+          "default": { "value": "{color.reference.yellow.500}", "type": "color" },
+          "hover": { "value": "{color.reference.yellow.600}", "type": "color" },
+          "active": { "value": "{color.reference.yellow.700}", "type": "color" }
+        }
+      },
+      "feedback": {
+        "success": {
+          "background": { "value": "{color.reference.green.50}", "type": "color" },
+          "border": { "value": "{color.reference.green.200}", "type": "color" },
+          "text": { "value": "{color.reference.green.800}", "type": "color" }
+        },
+        "warning": {
+          "background": { "value": "{color.reference.yellow.50}", "type": "color" },
+          "border": { "value": "{color.reference.yellow.200}", "type": "color" },
+          "text": { "value": "{color.reference.yellow.800}", "type": "color" }
+        },
+        "error": {
+          "background": { "value": "{color.reference.red.50}", "type": "color" },
+          "border": { "value": "{color.reference.red.200}", "type": "color" },
+          "text": { "value": "{color.reference.red.800}", "type": "color" }
+        },
+        "info": {
+          "background": { "value": "{color.reference.blue.50}", "type": "color" },
+          "border": { "value": "{color.reference.blue.200}", "type": "color" },
+          "text": { "value": "{color.reference.blue.800}", "type": "color" }
+        }
+      }
+    }
+  }
+}

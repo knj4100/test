@@ -1,0 +1,2282 @@
+{
+  "version": "1.0",
+  "collections": [
+    {
+      "id": "foundation",
+      "name": "Foundation",
+      "description": "Foundation design tokens including colors, typography, and spacing",
+      "modes": [
+        {
+          "id": "light",
+          "name": "Light",
+          "variables": {
+            "color/reference/gray/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9764705882352941,
+                "g": 0.9803921568627451,
+                "b": 0.984313725490196,
+                "a": 1
+              }
+            },
+            "color/reference/gray/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9529411764705882,
+                "g": 0.9568627450980393,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/reference/gray/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8980392156862745,
+                "g": 0.9058823529411765,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/reference/gray/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8196078431372549,
+                "g": 0.8352941176470589,
+                "b": 0.8588235294117647,
+                "a": 1
+              }
+            },
+            "color/reference/gray/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.611764705882353,
+                "g": 0.6392156862745098,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/reference/gray/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.4196078431372549,
+                "g": 0.4470588235294118,
+                "b": 0.5019607843137255,
+                "a": 1
+              }
+            },
+            "color/reference/gray/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707,
+                "a": 1
+              }
+            },
+            "color/reference/gray/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.21568627450980393,
+                "g": 0.2549019607843137,
+                "b": 0.3176470588235294,
+                "a": 1
+              }
+            },
+            "color/reference/gray/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.12156862745098039,
+                "g": 0.1607843137254902,
+                "b": 0.21568627450980393,
+                "a": 1
+              }
+            },
+            "color/reference/gray/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.06666666666666667,
+                "g": 0.09411764705882353,
+                "b": 0.15294117647058825,
+                "a": 1
+              }
+            },
+            "color/reference/blue/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.9647058823529412,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/reference/blue/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8588235294117647,
+                "g": 0.9176470588235294,
+                "b": 0.996078431372549,
+                "a": 1
+              }
+            },
+            "color/reference/blue/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7490196078431373,
+                "g": 0.8588235294117647,
+                "b": 0.996078431372549,
+                "a": 1
+              }
+            },
+            "color/reference/blue/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5764705882352941,
+                "g": 0.7725490196078432,
+                "b": 0.9921568627450981,
+                "a": 1
+              }
+            },
+            "color/reference/blue/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.3764705882352941,
+                "g": 0.6470588235294118,
+                "b": 0.9803921568627451,
+                "a": 1
+              }
+            },
+            "color/reference/blue/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.23137254901960785,
+                "g": 0.5098039215686274,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/reference/blue/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/reference/blue/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11372549019607843,
+                "g": 0.3058823529411765,
+                "b": 0.8470588235294118,
+                "a": 1
+              }
+            },
+            "color/reference/blue/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11764705882352941,
+                "g": 0.25098039215686274,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/reference/blue/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11764705882352941,
+                "g": 0.22745098039215686,
+                "b": 0.5411764705882353,
+                "a": 1
+              }
+            },
+            "color/reference/green/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9411764705882353,
+                "g": 0.9921568627450981,
+                "b": 0.9568627450980393,
+                "a": 1
+              }
+            },
+            "color/reference/green/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8627450980392157,
+                "g": 0.9882352941176471,
+                "b": 0.9058823529411765,
+                "a": 1
+              }
+            },
+            "color/reference/green/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7333333333333333,
+                "g": 0.9686274509803922,
+                "b": 0.8156862745098039,
+                "a": 1
+              }
+            },
+            "color/reference/green/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5254901960784314,
+                "g": 0.9372549019607843,
+                "b": 0.6745098039215687,
+                "a": 1
+              }
+            },
+            "color/reference/green/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.2901960784313726,
+                "g": 0.8705882352941177,
+                "b": 0.5019607843137255,
+                "a": 1
+              }
+            },
+            "color/reference/green/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.13333333333333333,
+                "g": 0.7725490196078432,
+                "b": 0.3686274509803922,
+                "a": 1
+              }
+            },
+            "color/reference/green/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.6392156862745098,
+                "b": 0.2901960784313726,
+                "a": 1
+              }
+            },
+            "color/reference/green/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08235294117647059,
+                "g": 0.5019607843137255,
+                "b": 0.23921568627450981,
+                "a": 1
+              }
+            },
+            "color/reference/green/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.396078431372549,
+                "b": 0.20392156862745098,
+                "a": 1
+              }
+            },
+            "color/reference/green/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.0784313725490196,
+                "g": 0.3254901960784314,
+                "b": 0.17647058823529413,
+                "a": 1
+              }
+            },
+            "color/reference/red/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9490196078431372,
+                "b": 0.9490196078431372,
+                "a": 1
+              }
+            },
+            "color/reference/red/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              }
+            },
+            "color/reference/red/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.792156862745098,
+                "b": 0.792156862745098,
+                "a": 1
+              }
+            },
+            "color/reference/red/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.6470588235294118,
+                "b": 0.6470588235294118,
+                "a": 1
+              }
+            },
+            "color/reference/red/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9725490196078431,
+                "g": 0.44313725490196076,
+                "b": 0.44313725490196076,
+                "a": 1
+              }
+            },
+            "color/reference/red/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.26666666666666666,
+                "b": 0.26666666666666666,
+                "a": 1
+              }
+            },
+            "color/reference/red/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8627450980392157,
+                "g": 0.14901960784313725,
+                "b": 0.14901960784313725,
+                "a": 1
+              }
+            },
+            "color/reference/red/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7254901960784313,
+                "g": 0.10980392156862745,
+                "b": 0.10980392156862745,
+                "a": 1
+              }
+            },
+            "color/reference/red/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.6,
+                "g": 0.10588235294117647,
+                "b": 0.10588235294117647,
+                "a": 1
+              }
+            },
+            "color/reference/red/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.4980392156862745,
+                "g": 0.11372549019607843,
+                "b": 0.11372549019607843,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9882352941176471,
+                "b": 0.9098039215686274,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9529411764705882,
+                "b": 0.7803921568627451,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9921568627450981,
+                "g": 0.9019607843137255,
+                "b": 0.5411764705882353,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.8274509803921568,
+                "b": 0.30196078431372547,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.984313725490196,
+                "g": 0.7490196078431373,
+                "b": 0.1411764705882353,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9607843137254902,
+                "g": 0.6196078431372549,
+                "b": 0.043137254901960784,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8509803921568627,
+                "g": 0.4666666666666667,
+                "b": 0.023529411764705882,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7058823529411765,
+                "g": 0.3254901960784314,
+                "b": 0.03529411764705882,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5725490196078431,
+                "g": 0.25098039215686274,
+                "b": 0.054901960784313725,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.47058823529411764,
+                "g": 0.20784313725490197,
+                "b": 0.058823529411764705,
+                "a": 1
+              }
+            },
+            "color/reference/white": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/reference/black": {
+              "type": "COLOR",
+              "value": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 1
+              }
+            },
+            "color/system/background/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/background/secondary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9764705882352941,
+                "g": 0.9803921568627451,
+                "b": 0.984313725490196,
+                "a": 1
+              }
+            },
+            "color/system/background/surface": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/background/overlay": {
+              "type": "COLOR",
+              "value": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.5
+              }
+            },
+            "color/system/text/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.06666666666666667,
+                "g": 0.09411764705882353,
+                "b": 0.15294117647058825,
+                "a": 1
+              }
+            },
+            "color/system/text/secondary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707,
+                "a": 1
+              }
+            },
+            "color/system/text/tertiary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.611764705882353,
+                "g": 0.6392156862745098,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/system/text/inverse": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/text/disabled": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8196078431372549,
+                "g": 0.8352941176470589,
+                "b": 0.8588235294117647,
+                "a": 1
+              }
+            },
+            "color/system/border/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8980392156862745,
+                "g": 0.9058823529411765,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/system/border/secondary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9529411764705882,
+                "g": 0.9568627450980393,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/system/border/focus": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.23137254901960785,
+                "g": 0.5098039215686274,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/system/border/error": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.26666666666666666,
+                "b": 0.26666666666666666,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11372549019607843,
+                "g": 0.3058823529411765,
+                "b": 0.8470588235294118,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11764705882352941,
+                "g": 0.25098039215686274,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/disabled": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8196078431372549,
+                "g": 0.8352941176470589,
+                "b": 0.8588235294117647,
+                "a": 1
+              }
+            },
+            "color/system/action/secondary/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707,
+                "a": 1
+              }
+            },
+            "color/system/action/secondary/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.21568627450980393,
+                "g": 0.2549019607843137,
+                "b": 0.3176470588235294,
+                "a": 1
+              }
+            },
+            "color/system/action/secondary/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.12156862745098039,
+                "g": 0.1607843137254902,
+                "b": 0.21568627450980393,
+                "a": 1
+              }
+            },
+            "color/system/action/success/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.6392156862745098,
+                "b": 0.2901960784313726,
+                "a": 1
+              }
+            },
+            "color/system/action/success/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08235294117647059,
+                "g": 0.5019607843137255,
+                "b": 0.23921568627450981,
+                "a": 1
+              }
+            },
+            "color/system/action/success/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.396078431372549,
+                "b": 0.20392156862745098,
+                "a": 1
+              }
+            },
+            "color/system/action/danger/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8627450980392157,
+                "g": 0.14901960784313725,
+                "b": 0.14901960784313725,
+                "a": 1
+              }
+            },
+            "color/system/action/danger/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7254901960784313,
+                "g": 0.10980392156862745,
+                "b": 0.10980392156862745,
+                "a": 1
+              }
+            },
+            "color/system/action/danger/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.6,
+                "g": 0.10588235294117647,
+                "b": 0.10588235294117647,
+                "a": 1
+              }
+            },
+            "color/system/action/warning/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9607843137254902,
+                "g": 0.6196078431372549,
+                "b": 0.043137254901960784,
+                "a": 1
+              }
+            },
+            "color/system/action/warning/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8509803921568627,
+                "g": 0.4666666666666667,
+                "b": 0.023529411764705882,
+                "a": 1
+              }
+            },
+            "color/system/action/warning/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7058823529411765,
+                "g": 0.3254901960784314,
+                "b": 0.03529411764705882,
+                "a": 1
+              }
+            },
+            "color/system/feedback/success/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9411764705882353,
+                "g": 0.9921568627450981,
+                "b": 0.9568627450980393,
+                "a": 1
+              }
+            },
+            "color/system/feedback/success/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7333333333333333,
+                "g": 0.9686274509803922,
+                "b": 0.8156862745098039,
+                "a": 1
+              }
+            },
+            "color/system/feedback/success/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.396078431372549,
+                "b": 0.20392156862745098,
+                "a": 1
+              }
+            },
+            "color/system/feedback/warning/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9882352941176471,
+                "b": 0.9098039215686274,
+                "a": 1
+              }
+            },
+            "color/system/feedback/warning/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9921568627450981,
+                "g": 0.9019607843137255,
+                "b": 0.5411764705882353,
+                "a": 1
+              }
+            },
+            "color/system/feedback/warning/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5725490196078431,
+                "g": 0.25098039215686274,
+                "b": 0.054901960784313725,
+                "a": 1
+              }
+            },
+            "color/system/feedback/error/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9490196078431372,
+                "b": 0.9490196078431372,
+                "a": 1
+              }
+            },
+            "color/system/feedback/error/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.792156862745098,
+                "b": 0.792156862745098,
+                "a": 1
+              }
+            },
+            "color/system/feedback/error/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.6,
+                "g": 0.10588235294117647,
+                "b": 0.10588235294117647,
+                "a": 1
+              }
+            },
+            "color/system/feedback/info/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.9647058823529412,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/feedback/info/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7490196078431373,
+                "g": 0.8588235294117647,
+                "b": 0.996078431372549,
+                "a": 1
+              }
+            },
+            "color/system/feedback/info/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11764705882352941,
+                "g": 0.25098039215686274,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "spacing/reference/scale/0": {
+              "type": "FLOAT",
+              "value": 0
+            },
+            "spacing/reference/scale/1": {
+              "type": "FLOAT",
+              "value": 0.25
+            },
+            "spacing/reference/scale/2": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "spacing/reference/scale/3": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "spacing/reference/scale/4": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "spacing/reference/scale/5": {
+              "type": "FLOAT",
+              "value": 1.25
+            },
+            "spacing/reference/scale/6": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "spacing/reference/scale/8": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "spacing/reference/scale/10": {
+              "type": "FLOAT",
+              "value": 2.5
+            },
+            "spacing/reference/scale/12": {
+              "type": "FLOAT",
+              "value": 3
+            },
+            "spacing/reference/scale/16": {
+              "type": "FLOAT",
+              "value": 4
+            },
+            "spacing/reference/scale/20": {
+              "type": "FLOAT",
+              "value": 5
+            },
+            "spacing/reference/scale/24": {
+              "type": "FLOAT",
+              "value": 6
+            },
+            "spacing/reference/scale/32": {
+              "type": "FLOAT",
+              "value": 8
+            },
+            "typography/reference/fontFamily/sans": {
+              "type": "STRING",
+              "value": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+            },
+            "typography/reference/fontFamily/mono": {
+              "type": "STRING",
+              "value": "'SF Mono', Monaco, Inconsolata, 'Roboto Mono', monospace"
+            },
+            "typography/reference/fontSize/xs": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "typography/reference/fontSize/sm": {
+              "type": "FLOAT",
+              "value": 0.875
+            },
+            "typography/reference/fontSize/base": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "typography/reference/fontSize/lg": {
+              "type": "FLOAT",
+              "value": 1.125
+            },
+            "typography/reference/fontSize/xl": {
+              "type": "FLOAT",
+              "value": 1.25
+            },
+            "typography/reference/fontSize/2xl": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "typography/reference/fontSize/3xl": {
+              "type": "FLOAT",
+              "value": 1.875
+            },
+            "typography/reference/fontSize/4xl": {
+              "type": "FLOAT",
+              "value": 2.25
+            },
+            "typography/reference/fontSize/5xl": {
+              "type": "FLOAT",
+              "value": 3
+            },
+            "typography/reference/fontSize/6xl": {
+              "type": "FLOAT",
+              "value": 3.75
+            },
+            "typography/reference/fontWeight/thin": {
+              "type": "FLOAT",
+              "value": 100
+            },
+            "typography/reference/fontWeight/light": {
+              "type": "FLOAT",
+              "value": 300
+            },
+            "typography/reference/fontWeight/normal": {
+              "type": "FLOAT",
+              "value": 400
+            },
+            "typography/reference/fontWeight/medium": {
+              "type": "FLOAT",
+              "value": 500
+            },
+            "typography/reference/fontWeight/semibold": {
+              "type": "FLOAT",
+              "value": 600
+            },
+            "typography/reference/fontWeight/bold": {
+              "type": "FLOAT",
+              "value": 700
+            },
+            "typography/reference/fontWeight/extrabold": {
+              "type": "FLOAT",
+              "value": 800
+            },
+            "typography/reference/lineHeight/none": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "typography/reference/lineHeight/tight": {
+              "type": "FLOAT",
+              "value": 1.25
+            },
+            "typography/reference/lineHeight/snug": {
+              "type": "FLOAT",
+              "value": 1.375
+            },
+            "typography/reference/lineHeight/normal": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "typography/reference/lineHeight/relaxed": {
+              "type": "FLOAT",
+              "value": 1.625
+            },
+            "typography/reference/lineHeight/loose": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "border/reference/radius/none": {
+              "type": "FLOAT",
+              "value": 0
+            },
+            "border/reference/radius/sm": {
+              "type": "FLOAT",
+              "value": 0.125
+            },
+            "border/reference/radius/base": {
+              "type": "FLOAT",
+              "value": 0.25
+            },
+            "border/reference/radius/md": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "border/reference/radius/lg": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "border/reference/radius/xl": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "border/reference/radius/2xl": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "border/reference/radius/full": {
+              "type": "FLOAT",
+              "value": 9999
+            },
+            "border/reference/width/0": {
+              "type": "FLOAT",
+              "value": 0
+            },
+            "border/reference/width/1": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "border/reference/width/2": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "border/reference/width/4": {
+              "type": "FLOAT",
+              "value": 4
+            },
+            "border/reference/width/8": {
+              "type": "FLOAT",
+              "value": 8
+            },
+            "component/system/button/padding/x": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "component/system/button/padding/y": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "component/system/button/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "component/system/button/fontSize": {
+              "type": "FLOAT",
+              "value": 0.875
+            },
+            "component/system/button/fontWeight": {
+              "type": "FLOAT",
+              "value": 500
+            },
+            "component/system/button/borderWidth": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/input/padding/x": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "component/system/input/padding/y": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "component/system/input/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "component/system/input/fontSize": {
+              "type": "FLOAT",
+              "value": 0.875
+            },
+            "component/system/input/borderWidth": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "component/system/card/padding": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "component/system/card/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "component/system/card/borderWidth": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/card/gap": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/modal/padding": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "component/system/modal/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "component/system/modal/maxWidth": {
+              "type": "STRING",
+              "value": "32rem"
+            },
+            "component/system/alert/padding": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/alert/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "component/system/alert/borderWidth": {
+              "type": "FLOAT",
+              "value": 1
+            }
+          }
+        },
+        {
+          "id": "dark",
+          "name": "Dark",
+          "variables": {
+            "color/reference/gray/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9764705882352941,
+                "g": 0.9803921568627451,
+                "b": 0.984313725490196,
+                "a": 1
+              }
+            },
+            "color/reference/gray/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9529411764705882,
+                "g": 0.9568627450980393,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/reference/gray/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8980392156862745,
+                "g": 0.9058823529411765,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/reference/gray/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8196078431372549,
+                "g": 0.8352941176470589,
+                "b": 0.8588235294117647,
+                "a": 1
+              }
+            },
+            "color/reference/gray/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.611764705882353,
+                "g": 0.6392156862745098,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/reference/gray/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.4196078431372549,
+                "g": 0.4470588235294118,
+                "b": 0.5019607843137255,
+                "a": 1
+              }
+            },
+            "color/reference/gray/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707,
+                "a": 1
+              }
+            },
+            "color/reference/gray/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.21568627450980393,
+                "g": 0.2549019607843137,
+                "b": 0.3176470588235294,
+                "a": 1
+              }
+            },
+            "color/reference/gray/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.12156862745098039,
+                "g": 0.1607843137254902,
+                "b": 0.21568627450980393,
+                "a": 1
+              }
+            },
+            "color/reference/gray/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.06666666666666667,
+                "g": 0.09411764705882353,
+                "b": 0.15294117647058825,
+                "a": 1
+              }
+            },
+            "color/reference/blue/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.9647058823529412,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/reference/blue/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8588235294117647,
+                "g": 0.9176470588235294,
+                "b": 0.996078431372549,
+                "a": 1
+              }
+            },
+            "color/reference/blue/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7490196078431373,
+                "g": 0.8588235294117647,
+                "b": 0.996078431372549,
+                "a": 1
+              }
+            },
+            "color/reference/blue/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5764705882352941,
+                "g": 0.7725490196078432,
+                "b": 0.9921568627450981,
+                "a": 1
+              }
+            },
+            "color/reference/blue/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.3764705882352941,
+                "g": 0.6470588235294118,
+                "b": 0.9803921568627451,
+                "a": 1
+              }
+            },
+            "color/reference/blue/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.23137254901960785,
+                "g": 0.5098039215686274,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/reference/blue/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/reference/blue/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11372549019607843,
+                "g": 0.3058823529411765,
+                "b": 0.8470588235294118,
+                "a": 1
+              }
+            },
+            "color/reference/blue/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11764705882352941,
+                "g": 0.25098039215686274,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/reference/blue/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.11764705882352941,
+                "g": 0.22745098039215686,
+                "b": 0.5411764705882353,
+                "a": 1
+              }
+            },
+            "color/reference/green/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9411764705882353,
+                "g": 0.9921568627450981,
+                "b": 0.9568627450980393,
+                "a": 1
+              }
+            },
+            "color/reference/green/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8627450980392157,
+                "g": 0.9882352941176471,
+                "b": 0.9058823529411765,
+                "a": 1
+              }
+            },
+            "color/reference/green/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7333333333333333,
+                "g": 0.9686274509803922,
+                "b": 0.8156862745098039,
+                "a": 1
+              }
+            },
+            "color/reference/green/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5254901960784314,
+                "g": 0.9372549019607843,
+                "b": 0.6745098039215687,
+                "a": 1
+              }
+            },
+            "color/reference/green/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.2901960784313726,
+                "g": 0.8705882352941177,
+                "b": 0.5019607843137255,
+                "a": 1
+              }
+            },
+            "color/reference/green/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.13333333333333333,
+                "g": 0.7725490196078432,
+                "b": 0.3686274509803922,
+                "a": 1
+              }
+            },
+            "color/reference/green/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.6392156862745098,
+                "b": 0.2901960784313726,
+                "a": 1
+              }
+            },
+            "color/reference/green/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08235294117647059,
+                "g": 0.5019607843137255,
+                "b": 0.23921568627450981,
+                "a": 1
+              }
+            },
+            "color/reference/green/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.396078431372549,
+                "b": 0.20392156862745098,
+                "a": 1
+              }
+            },
+            "color/reference/green/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.0784313725490196,
+                "g": 0.3254901960784314,
+                "b": 0.17647058823529413,
+                "a": 1
+              }
+            },
+            "color/reference/red/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9490196078431372,
+                "b": 0.9490196078431372,
+                "a": 1
+              }
+            },
+            "color/reference/red/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.8862745098039215,
+                "b": 0.8862745098039215,
+                "a": 1
+              }
+            },
+            "color/reference/red/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.792156862745098,
+                "b": 0.792156862745098,
+                "a": 1
+              }
+            },
+            "color/reference/red/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.6470588235294118,
+                "b": 0.6470588235294118,
+                "a": 1
+              }
+            },
+            "color/reference/red/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9725490196078431,
+                "g": 0.44313725490196076,
+                "b": 0.44313725490196076,
+                "a": 1
+              }
+            },
+            "color/reference/red/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.26666666666666666,
+                "b": 0.26666666666666666,
+                "a": 1
+              }
+            },
+            "color/reference/red/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8627450980392157,
+                "g": 0.14901960784313725,
+                "b": 0.14901960784313725,
+                "a": 1
+              }
+            },
+            "color/reference/red/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7254901960784313,
+                "g": 0.10980392156862745,
+                "b": 0.10980392156862745,
+                "a": 1
+              }
+            },
+            "color/reference/red/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.6,
+                "g": 0.10588235294117647,
+                "b": 0.10588235294117647,
+                "a": 1
+              }
+            },
+            "color/reference/red/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.4980392156862745,
+                "g": 0.11372549019607843,
+                "b": 0.11372549019607843,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/50": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9882352941176471,
+                "b": 0.9098039215686274,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/100": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.996078431372549,
+                "g": 0.9529411764705882,
+                "b": 0.7803921568627451,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/200": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9921568627450981,
+                "g": 0.9019607843137255,
+                "b": 0.5411764705882353,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/300": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.8274509803921568,
+                "b": 0.30196078431372547,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/400": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.984313725490196,
+                "g": 0.7490196078431373,
+                "b": 0.1411764705882353,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/500": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9607843137254902,
+                "g": 0.6196078431372549,
+                "b": 0.043137254901960784,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8509803921568627,
+                "g": 0.4666666666666667,
+                "b": 0.023529411764705882,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/700": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.7058823529411765,
+                "g": 0.3254901960784314,
+                "b": 0.03529411764705882,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/800": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5725490196078431,
+                "g": 0.25098039215686274,
+                "b": 0.054901960784313725,
+                "a": 1
+              }
+            },
+            "color/reference/yellow/900": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.47058823529411764,
+                "g": 0.20784313725490197,
+                "b": 0.058823529411764705,
+                "a": 1
+              }
+            },
+            "color/reference/white": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/reference/black": {
+              "type": "COLOR",
+              "value": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 1
+              }
+            },
+            "color/system/background/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.06666666666666667,
+                "g": 0.09411764705882353,
+                "b": 0.15294117647058825,
+                "a": 1
+              }
+            },
+            "color/system/background/secondary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.12156862745098039,
+                "g": 0.1607843137254902,
+                "b": 0.21568627450980393,
+                "a": 1
+              }
+            },
+            "color/system/background/surface": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.12156862745098039,
+                "g": 0.1607843137254902,
+                "b": 0.21568627450980393,
+                "a": 1
+              }
+            },
+            "color/system/background/overlay": {
+              "type": "COLOR",
+              "value": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0.7
+              }
+            },
+            "color/system/text/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9529411764705882,
+                "g": 0.9568627450980393,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/system/text/secondary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8196078431372549,
+                "g": 0.8352941176470589,
+                "b": 0.8588235294117647,
+                "a": 1
+              }
+            },
+            "color/system/text/tertiary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.4196078431372549,
+                "g": 0.4470588235294118,
+                "b": 0.5019607843137255,
+                "a": 1
+              }
+            },
+            "color/system/text/inverse": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.06666666666666667,
+                "g": 0.09411764705882353,
+                "b": 0.15294117647058825,
+                "a": 1
+              }
+            },
+            "color/system/text/disabled": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707,
+                "a": 1
+              }
+            },
+            "color/system/border/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.21568627450980393,
+                "g": 0.2549019607843137,
+                "b": 0.3176470588235294,
+                "a": 1
+              }
+            },
+            "color/system/border/secondary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.12156862745098039,
+                "g": 0.1607843137254902,
+                "b": 0.21568627450980393,
+                "a": 1
+              }
+            },
+            "color/system/border/focus": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.3764705882352941,
+                "g": 0.6470588235294118,
+                "b": 0.9803921568627451,
+                "a": 1
+              }
+            },
+            "color/system/border/error": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9725490196078431,
+                "g": 0.44313725490196076,
+                "b": 0.44313725490196076,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.23137254901960785,
+                "g": 0.5098039215686274,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.3764705882352941,
+                "g": 0.6470588235294118,
+                "b": 0.9803921568627451,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5764705882352941,
+                "g": 0.7725490196078432,
+                "b": 0.9921568627450981,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/disabled": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.29411764705882354,
+                "g": 0.3333333333333333,
+                "b": 0.38823529411764707,
+                "a": 1
+              }
+            },
+            "color/system/action/secondary/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.611764705882353,
+                "g": 0.6392156862745098,
+                "b": 0.6862745098039216,
+                "a": 1
+              }
+            },
+            "color/system/action/secondary/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8196078431372549,
+                "g": 0.8352941176470589,
+                "b": 0.8588235294117647,
+                "a": 1
+              }
+            },
+            "color/system/action/secondary/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8980392156862745,
+                "g": 0.9058823529411765,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/system/action/success/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.13333333333333333,
+                "g": 0.7725490196078432,
+                "b": 0.3686274509803922,
+                "a": 1
+              }
+            },
+            "color/system/action/success/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.2901960784313726,
+                "g": 0.8705882352941177,
+                "b": 0.5019607843137255,
+                "a": 1
+              }
+            },
+            "color/system/action/success/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5254901960784314,
+                "g": 0.9372549019607843,
+                "b": 0.6745098039215687,
+                "a": 1
+              }
+            },
+            "color/system/action/danger/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.26666666666666666,
+                "b": 0.26666666666666666,
+                "a": 1
+              }
+            },
+            "color/system/action/danger/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9725490196078431,
+                "g": 0.44313725490196076,
+                "b": 0.44313725490196076,
+                "a": 1
+              }
+            },
+            "color/system/action/danger/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.6470588235294118,
+                "b": 0.6470588235294118,
+                "a": 1
+              }
+            },
+            "color/system/action/warning/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.984313725490196,
+                "g": 0.7490196078431373,
+                "b": 0.1411764705882353,
+                "a": 1
+              }
+            },
+            "color/system/action/warning/hover": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.8274509803921568,
+                "b": 0.30196078431372547,
+                "a": 1
+              }
+            },
+            "color/system/action/warning/active": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9921568627450981,
+                "g": 0.9019607843137255,
+                "b": 0.5411764705882353,
+                "a": 1
+              }
+            },
+            "color/system/feedback/success/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.13333333333333333,
+                "g": 0.7725490196078432,
+                "b": 0.3686274509803922,
+                "a": 0.1
+              }
+            },
+            "color/system/feedback/success/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.08627450980392157,
+                "g": 0.6392156862745098,
+                "b": 0.2901960784313726,
+                "a": 1
+              }
+            },
+            "color/system/feedback/success/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5254901960784314,
+                "g": 0.9372549019607843,
+                "b": 0.6745098039215687,
+                "a": 1
+              }
+            },
+            "color/system/feedback/warning/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9607843137254902,
+                "g": 0.6196078431372549,
+                "b": 0.043137254901960784,
+                "a": 0.1
+              }
+            },
+            "color/system/feedback/warning/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8509803921568627,
+                "g": 0.4666666666666667,
+                "b": 0.023529411764705882,
+                "a": 1
+              }
+            },
+            "color/system/feedback/warning/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.8274509803921568,
+                "b": 0.30196078431372547,
+                "a": 1
+              }
+            },
+            "color/system/feedback/error/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9372549019607843,
+                "g": 0.26666666666666666,
+                "b": 0.26666666666666666,
+                "a": 0.1
+              }
+            },
+            "color/system/feedback/error/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.8627450980392157,
+                "g": 0.14901960784313725,
+                "b": 0.14901960784313725,
+                "a": 1
+              }
+            },
+            "color/system/feedback/error/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.9882352941176471,
+                "g": 0.6470588235294118,
+                "b": 0.6470588235294118,
+                "a": 1
+              }
+            },
+            "color/system/feedback/info/background": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.23137254901960785,
+                "g": 0.5098039215686274,
+                "b": 0.9647058823529412,
+                "a": 0.1
+              }
+            },
+            "color/system/feedback/info/border": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/system/feedback/info/text": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.5764705882352941,
+                "g": 0.7725490196078432,
+                "b": 0.9921568627450981,
+                "a": 1
+              }
+            },
+            "spacing/reference/scale/0": {
+              "type": "FLOAT",
+              "value": 0
+            },
+            "spacing/reference/scale/1": {
+              "type": "FLOAT",
+              "value": 0.25
+            },
+            "spacing/reference/scale/2": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "spacing/reference/scale/3": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "spacing/reference/scale/4": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "spacing/reference/scale/5": {
+              "type": "FLOAT",
+              "value": 1.25
+            },
+            "spacing/reference/scale/6": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "spacing/reference/scale/8": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "spacing/reference/scale/10": {
+              "type": "FLOAT",
+              "value": 2.5
+            },
+            "spacing/reference/scale/12": {
+              "type": "FLOAT",
+              "value": 3
+            },
+            "spacing/reference/scale/16": {
+              "type": "FLOAT",
+              "value": 4
+            },
+            "spacing/reference/scale/20": {
+              "type": "FLOAT",
+              "value": 5
+            },
+            "spacing/reference/scale/24": {
+              "type": "FLOAT",
+              "value": 6
+            },
+            "spacing/reference/scale/32": {
+              "type": "FLOAT",
+              "value": 8
+            },
+            "typography/reference/fontFamily/sans": {
+              "type": "STRING",
+              "value": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+            },
+            "typography/reference/fontFamily/mono": {
+              "type": "STRING",
+              "value": "'SF Mono', Monaco, Inconsolata, 'Roboto Mono', monospace"
+            },
+            "typography/reference/fontSize/xs": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "typography/reference/fontSize/sm": {
+              "type": "FLOAT",
+              "value": 0.875
+            },
+            "typography/reference/fontSize/base": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "typography/reference/fontSize/lg": {
+              "type": "FLOAT",
+              "value": 1.125
+            },
+            "typography/reference/fontSize/xl": {
+              "type": "FLOAT",
+              "value": 1.25
+            },
+            "typography/reference/fontSize/2xl": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "typography/reference/fontSize/3xl": {
+              "type": "FLOAT",
+              "value": 1.875
+            },
+            "typography/reference/fontSize/4xl": {
+              "type": "FLOAT",
+              "value": 2.25
+            },
+            "typography/reference/fontSize/5xl": {
+              "type": "FLOAT",
+              "value": 3
+            },
+            "typography/reference/fontSize/6xl": {
+              "type": "FLOAT",
+              "value": 3.75
+            },
+            "typography/reference/fontWeight/thin": {
+              "type": "FLOAT",
+              "value": 100
+            },
+            "typography/reference/fontWeight/light": {
+              "type": "FLOAT",
+              "value": 300
+            },
+            "typography/reference/fontWeight/normal": {
+              "type": "FLOAT",
+              "value": 400
+            },
+            "typography/reference/fontWeight/medium": {
+              "type": "FLOAT",
+              "value": 500
+            },
+            "typography/reference/fontWeight/semibold": {
+              "type": "FLOAT",
+              "value": 600
+            },
+            "typography/reference/fontWeight/bold": {
+              "type": "FLOAT",
+              "value": 700
+            },
+            "typography/reference/fontWeight/extrabold": {
+              "type": "FLOAT",
+              "value": 800
+            },
+            "typography/reference/lineHeight/none": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "typography/reference/lineHeight/tight": {
+              "type": "FLOAT",
+              "value": 1.25
+            },
+            "typography/reference/lineHeight/snug": {
+              "type": "FLOAT",
+              "value": 1.375
+            },
+            "typography/reference/lineHeight/normal": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "typography/reference/lineHeight/relaxed": {
+              "type": "FLOAT",
+              "value": 1.625
+            },
+            "typography/reference/lineHeight/loose": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "border/reference/radius/none": {
+              "type": "FLOAT",
+              "value": 0
+            },
+            "border/reference/radius/sm": {
+              "type": "FLOAT",
+              "value": 0.125
+            },
+            "border/reference/radius/base": {
+              "type": "FLOAT",
+              "value": 0.25
+            },
+            "border/reference/radius/md": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "border/reference/radius/lg": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "border/reference/radius/xl": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "border/reference/radius/2xl": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "border/reference/radius/full": {
+              "type": "FLOAT",
+              "value": 9999
+            },
+            "border/reference/width/0": {
+              "type": "FLOAT",
+              "value": 0
+            },
+            "border/reference/width/1": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "border/reference/width/2": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "border/reference/width/4": {
+              "type": "FLOAT",
+              "value": 4
+            },
+            "border/reference/width/8": {
+              "type": "FLOAT",
+              "value": 8
+            },
+            "component/system/button/padding/x": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "component/system/button/padding/y": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "component/system/button/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "component/system/button/fontSize": {
+              "type": "FLOAT",
+              "value": 0.875
+            },
+            "component/system/button/fontWeight": {
+              "type": "FLOAT",
+              "value": 500
+            },
+            "component/system/button/borderWidth": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/input/padding/x": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "component/system/input/padding/y": {
+              "type": "FLOAT",
+              "value": 0.75
+            },
+            "component/system/input/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "component/system/input/fontSize": {
+              "type": "FLOAT",
+              "value": 0.875
+            },
+            "component/system/input/borderWidth": {
+              "type": "FLOAT",
+              "value": 2
+            },
+            "component/system/card/padding": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "component/system/card/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "component/system/card/borderWidth": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/card/gap": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/modal/padding": {
+              "type": "FLOAT",
+              "value": 1.5
+            },
+            "component/system/modal/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.5
+            },
+            "component/system/modal/maxWidth": {
+              "type": "STRING",
+              "value": "32rem"
+            },
+            "component/system/alert/padding": {
+              "type": "FLOAT",
+              "value": 1
+            },
+            "component/system/alert/borderRadius": {
+              "type": "FLOAT",
+              "value": 0.375
+            },
+            "component/system/alert/borderWidth": {
+              "type": "FLOAT",
+              "value": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

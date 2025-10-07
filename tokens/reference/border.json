@@ -1,0 +1,23 @@
+{
+  "border": {
+    "reference": {
+      "radius": {
+        "none": { "value": "0", "type": "borderRadius" },
+        "sm": { "value": "0.125rem", "type": "borderRadius" },
+        "base": { "value": "0.25rem", "type": "borderRadius" },
+        "md": { "value": "0.375rem", "type": "borderRadius" },
+        "lg": { "value": "0.5rem", "type": "borderRadius" },
+        "xl": { "value": "0.75rem", "type": "borderRadius" },
+        "2xl": { "value": "1rem", "type": "borderRadius" },
+        "full": { "value": "9999px", "type": "borderRadius" }
+      },
+      "width": {
+        "0": { "value": "0", "type": "borderWidth" },
+        "1": { "value": "1px", "type": "borderWidth" },
+        "2": { "value": "2px", "type": "borderWidth" },
+        "4": { "value": "4px", "type": "borderWidth" },
+        "8": { "value": "8px", "type": "borderWidth" }
+      }
+    }
+  }
+}

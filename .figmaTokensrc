@@ -1,0 +1,15 @@
+{
+  "source": "tokens-studio.json",
+  "updateMode": "page",
+  "updateRemote": true,
+  "updateOnChange": true,
+  "updateStyles": true,
+  "createStylesWithVariableReferences": true,
+  "ignoreFirstPartForStyles": false,
+  "prefixStylesWithThemeName": true,
+  "renameExistingStylesAndVariables": false,
+  "inspectDeep": false,
+  "shouldSwapVariables": false,
+  "baseFontSize": 16,
+  "aliasBaseFontSize": 16
+}

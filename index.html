@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lit Components Showcase</title>
+    <script type="importmap">
+    {
+      "imports": {
+        "lit": "./node_modules/lit/index.js",
+        "lit/": "./node_modules/lit/",
+        "@lit/reactive-element": "./node_modules/@lit/reactive-element/reactive-element.js",
+        "@lit/reactive-element/": "./node_modules/@lit/reactive-element/",
+        "lit-html": "./node_modules/lit-html/lit-html.js",
+        "lit-html/": "./node_modules/lit-html/",
+        "lit-element": "./node_modules/lit-element/lit-element.js",
+        "lit-element/": "./node_modules/lit-element/"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="./dist/tokens.css">
+    <link rel="stylesheet" href="./dist/tokens-dark.css">
+    <style>
+        * {
+            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+        
+        body {
+            font-family: var(--typography-reference-fontFamily-sans);
+            margin: 0;
+            padding: var(--spacing-reference-scale-5);
+            background-color: var(--color-system-background-secondary);
+            color: var(--color-system-text-primary);
+            line-height: var(--typography-reference-lineHeight-normal);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background: var(--color-system-action-primary-default);
+            color: var(--color-system-text-inverse);
+            padding: var(--spacing-reference-scale-10);
+            text-align: center;
+            border-radius: var(--border-reference-radius-lg);
+            margin-bottom: var(--spacing-reference-scale-8);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-reference-scale-4);
+        }
+        
+        .section {
+            background: var(--color-system-background-surface);
+            padding: var(--spacing-reference-scale-8);
+            margin-bottom: var(--spacing-reference-scale-8);
+            border-radius: var(--border-reference-radius-lg);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border: var(--border-reference-width-1) solid var(--color-system-border-primary);
+        }
+        
+        .section h2 {
+            margin-top: 0;
+            color: var(--color-system-text-primary);
+            border-bottom: var(--border-reference-width-2) solid var(--color-system-action-primary-default);
+            padding-bottom: var(--spacing-reference-scale-2);
+        }
+        
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .demo-item {
+            padding: var(--spacing-reference-scale-5);
+            border: var(--border-reference-width-1) solid var(--color-system-border-primary);
+            border-radius: var(--border-reference-radius-md);
+            background: var(--color-system-background-secondary);
+        }
+        
+        .demo-item h3 {
+            margin-top: 0;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        hr {
+            border: none;
+            height: 1px;
+            background: #e1e5e9;
+            margin: 30px 0;
+        }
+        
+        modal-component {
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>🚀 Lit Web Components Showcase</h1>
+                <p>Design Token System で構築された10種類の標準的なコンポーネントライブラリ</p>
+            </div>
+            <theme-switcher></theme-switcher>
+        </div>
+
+        <!-- Buttons Section -->
+        <div class="section">
+            <h2>1. Button Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Primary Buttons</h3>
+                    <div class="button-group">
+                        <button-component variant="primary">Primary</button-component>
+                        <button-component variant="secondary">Secondary</button-component>
+                        <button-component variant="success">Success</button-component>
+                        <button-component variant="danger">Danger</button-component>
+                    </div>
+                </div>
+                <div class="demo-item">
+                    <h3>Outline Button</h3>
+                    <button-component variant="outline">Outline</button-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="section">
+            <h2>2. Input Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Text Inputs</h3>
+                    <input-component label="Name" placeholder="Enter your name" required></input-component>
+                    <input-component label="Email" type="email" placeholder="your@email.com"></input-component>
+                    <input-component label="Password" type="password" placeholder="Password"></input-component>
+                </div>
+                <div class="demo-item">
+                    <h3>Textarea</h3>
+                    <input-component label="Message" multiline placeholder="Enter your message..."></input-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards Section -->
+        <div class="section">
+            <h2>3. Card Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <card-component title="Standard Card" subtitle="Basic card example">
+                        <p>This is the card content. Cards are great for displaying grouped information.</p>
+                        <button-component slot="footer" variant="primary">Action</button-component>
+                    </card-component>
+                </div>
+                <div class="demo-item">
+                    <card-component title="Elevated Card" elevated>
+                        <p>This card has elevated styling with enhanced shadow.</p>
+                        <button-component slot="footer" variant="secondary">Learn More</button-component>
+                    </card-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alerts Section -->
+        <div class="section">
+            <h2>4. Alert Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Alert Types</h3>
+                    <alert-component type="success" message="Success! Your action was completed."></alert-component>
+                    <alert-component type="info" message="Info: Here's some helpful information."></alert-component>
+                    <alert-component type="warning" message="Warning: Please check your input."></alert-component>
+                    <alert-component type="error" message="Error: Something went wrong."></alert-component>
+                </div>
+                <div class="demo-item">
+                    <h3>Dismissible Alert</h3>
+                    <alert-component type="info" message="This alert can be dismissed." dismissible></alert-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="section">
+            <h2>5. Progress Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Progress Bars</h3>
+                    <progress-bar label="Loading..." value="30" max="100"></progress-bar>
+                    <progress-bar label="Upload Progress" value="75" max="100" variant="success"></progress-bar>
+                    <progress-bar label="Download" value="45" max="100" variant="warning"></progress-bar>
+                </div>
+                <div class="demo-item">
+                    <h3>No Label</h3>
+                    <progress-bar value="60" max="100" show-value="false"></progress-bar>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toggle Section -->
+        <div class="section">
+            <h2>6. Toggle Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Toggle Switches</h3>
+                    <toggle-component label="Enable notifications"></toggle-component>
+                    <toggle-component label="Dark mode" checked></toggle-component>
+                    <toggle-component label="Auto-save"></toggle-component>
+                </div>
+                <div class="demo-item">
+                    <h3>Disabled Toggle</h3>
+                    <toggle-component label="Disabled option" disabled></toggle-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Section -->
+        <div class="section">
+            <h2>7. Dropdown Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Select Dropdown</h3>
+                    <dropdown-component placeholder="Choose an option"></dropdown-component>
+                </div>
+                <div class="demo-item">
+                    <h3>With Default Selection</h3>
+                    <dropdown-component value="option2"></dropdown-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tooltip Section -->
+        <div class="section">
+            <h2>8. Tooltip Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Tooltip Positions</h3>
+                    <tooltip-component text="Top tooltip" position="top">
+                        <button-component variant="primary">Hover me (Top)</button-component>
+                    </tooltip-component>
+                    <tooltip-component text="Right tooltip" position="right">
+                        <button-component variant="secondary">Hover me (Right)</button-component>
+                    </tooltip-component>
+                </div>
+                <div class="demo-item">
+                    <h3>More Tooltips</h3>
+                    <tooltip-component text="Bottom tooltip" position="bottom">
+                        <button-component variant="success">Hover me (Bottom)</button-component>
+                    </tooltip-component>
+                    <tooltip-component text="Left tooltip" position="left">
+                        <button-component variant="danger">Hover me (Left)</button-component>
+                    </tooltip-component>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabs Section -->
+        <div class="section">
+            <h2>9. Tabs Component</h2>
+            <div class="demo-item">
+                <tabs-component></tabs-component>
+            </div>
+        </div>
+
+        <!-- Modal Section -->
+        <div class="section">
+            <h2>10. Modal Component</h2>
+            <div class="demo-item">
+                <h3>Modal Demo</h3>
+                <button-component variant="primary" id="open-modal">Open Modal</button-component>
+                
+                <modal-component id="demo-modal" title="Demo Modal">
+                    <p>This is a modal dialog. It overlays the page content and can be used for confirmations, forms, or detailed information.</p>
+                    <p>Click the backdrop or the close button to dismiss it.</p>
+                    <button-component slot="footer" variant="secondary" id="close-modal">Close</button-component>
+                    <button-component slot="footer" variant="primary">Save Changes</button-component>
+                </modal-component>
+            </div>
+        </div>
+
+        <!-- Original Component -->
+        <div class="section">
+            <h2>Bonus: Original Counter Component</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <my-element title="Welcome to Lit!"></my-element>
+                </div>
+                <div class="demo-item">
+                    <my-element title="Another Instance" counter="5"></my-element>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gauge Section -->
+        <div class="section">
+            <h2>11. Gauge Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Basic Gauges</h3>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <gauge-component value="75" label="Progress" icon="favorite"></gauge-component>
+                        <gauge-component value="60" label="Performance" icon="star" variant="success"></gauge-component>
+                        <gauge-component value="45" label="Storage" icon="settings" variant="warning"></gauge-component>
+                        <gauge-component value="90" label="CPU Usage" icon="close" variant="danger"></gauge-component>
+                    </div>
+                </div>
+                <div class="demo-item">
+                    <h3>Different Sizes</h3>
+                    <div style="display: flex; gap: 2rem; align-items: center; justify-content: center; flex-wrap: wrap;">
+                        <gauge-component value="80" size="small" label="Small" icon="check_circle"></gauge-component>
+                        <gauge-component value="65" size="medium" label="Medium" icon="favorite"></gauge-component>
+                        <gauge-component value="50" size="large" label="Large" icon="star"></gauge-component>
+                    </div>
+                </div>
+                <div class="demo-item">
+                    <h3>Custom Values</h3>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <gauge-component value="8" max="10" min="0" label="Rating" icon="star" variant="warning" unit="/10"></gauge-component>
+                        <gauge-component value="350" max="500" min="0" label="Speed" icon="favorite" variant="info" unit=" km/h"></gauge-component>
+                        <gauge-component value="42" max="100" min="0" label="Battery" icon="favorite" variant="success"></gauge-component>
+                    </div>
+                </div>
+                <div class="demo-item">
+                    <h3>Icon Only</h3>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <gauge-component value="85" icon="check_circle" variant="success" show-value="false"></gauge-component>
+                        <gauge-component value="60" icon="favorite" variant="danger" show-value="false"></gauge-component>
+                        <gauge-component value="40" icon="star" variant="warning" show-value="false"></gauge-component>
+                    </div>
+                </div>
+                <div class="demo-item">
+                    <h3>Circular Gauges (360度)</h3>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <gauge-component value="75" icon="favorite" variant="success" circular size="small"></gauge-component>
+                        <gauge-component value="60" icon="star" variant="info" circular size="medium"></gauge-component>
+                        <gauge-component value="85" icon="check_circle" variant="warning" circular size="large"></gauge-component>
+                    </div>
+                </div>
+                <div class="demo-item">
+                    <h3>Temperature Gauges (温度表示)</h3>
+                    <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+                        <gauge-component value="15" min="0" max="40" icon="favorite" variant="info" temperature size="small"></gauge-component>
+                        <gauge-component value="25" min="0" max="40" icon="favorite" variant="success" temperature size="medium"></gauge-component>
+                        <gauge-component value="35" min="0" max="40" icon="favorite" variant="warning" temperature size="large"></gauge-component>
+                    </div>
+                    <p style="margin-top: 1rem; color: var(--color-system-text-secondary); font-size: var(--typography-reference-fontSize-sm);">
+                        温度範囲: 0℃〜40℃。点が現在温度を示します。
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Widget Section -->
+        <div class="section">
+            <h2>12. Widget Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Widget with Gauge</h3>
+                    <widget-component title="Performance" subtitle="System Status" accent="primary">
+                        <gauge-component value="75" label="CPU Usage" icon="settings" variant="info" size="medium"></gauge-component>
+                    </widget-component>
+                </div>
+                <div class="demo-item">
+                    <h3>Multiple Gauges</h3>
+                    <widget-component title="System Monitor" size="large" elevated>
+                        <div style="display: flex; gap: 2rem; justify-content: space-around; flex-wrap: wrap;">
+                            <gauge-component value="65" label="CPU" icon="settings" variant="success" size="small"></gauge-component>
+                            <gauge-component value="80" label="Memory" icon="favorite" variant="warning" size="small"></gauge-component>
+                            <gauge-component value="45" label="Disk" icon="check_circle" variant="info" size="small"></gauge-component>
+                        </div>
+                        <button-component slot="footer" variant="primary">View Details</button-component>
+                    </widget-component>
+                </div>
+                <div class="demo-item">
+                    <h3>Widget with Actions</h3>
+                    <widget-component title="Battery Status" subtitle="Charging" accent="success">
+                        <gauge-component value="85" label="Charge Level" icon="favorite" variant="success" size="medium"></gauge-component>
+                        <icon-component slot="actions" name="settings" size="20px"></icon-component>
+                        <div slot="footer" style="display: flex; gap: 0.5rem; width: 100%;">
+                            <button-component variant="outline" style="flex: 1;">Optimize</button-component>
+                            <button-component variant="primary" style="flex: 1;">Settings</button-component>
+                        </div>
+                    </widget-component>
+                </div>
+                <div class="demo-item">
+                    <h3>Widget Variants</h3>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <widget-component title="Warning" accent="warning" size="small">
+                            <p>Storage space is running low</p>
+                        </widget-component>
+                        <widget-component title="Error" accent="danger" size="small" elevated>
+                            <p>Connection failed</p>
+                        </widget-component>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Icons Section -->
+        <div class="section">
+            <h2>13. Icon Components</h2>
+            <div class="demo-grid">
+                <div class="demo-item">
+                    <h3>Basic Icons</h3>
+                    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+                        <icon-component name="home" size="24px"></icon-component>
+                        <icon-component name="search" size="24px"></icon-component>
+                        <icon-component name="settings" size="24px"></icon-component>
+                        <icon-component name="menu" size="24px"></icon-component>
+                    </div>
+                    <p>Icons loaded from SVG files in the symbols folder</p>
+                </div>
+                <div class="demo-item">
+                    <h3>Colored Icons</h3>
+                    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+                        <icon-component name="star" size="24px" color="var(--color-system-action-warning-default)"></icon-component>
+                        <icon-component name="favorite" size="24px" color="var(--color-system-action-danger-default)"></icon-component>
+                        <icon-component name="check_circle" size="24px" color="var(--color-system-action-success-default)"></icon-component>
+                        <icon-component name="close" size="24px" color="var(--color-system-action-danger-default)"></icon-component>
+                    </div>
+                    <p>Icons with custom colors using design tokens</p>
+                </div>
+                <div class="demo-item">
+                    <h3>Different Sizes</h3>
+                    <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem;">
+                        <icon-component name="add" size="16px"></icon-component>
+                        <icon-component name="add" size="24px"></icon-component>
+                        <icon-component name="add" size="32px"></icon-component>
+                        <icon-component name="add" size="48px"></icon-component>
+                    </div>
+                    <p>Icons in various sizes</p>
+                </div>
+                <div class="demo-item">
+                    <h3>In Buttons</h3>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        <button-component variant="primary">
+                            <icon-component name="add" size="16px" color="white" style="margin-right: 0.5rem;"></icon-component>
+                            Add Item
+                        </button-component>
+                        <button-component variant="secondary">
+                            <icon-component name="search" size="16px" style="margin-right: 0.5rem;"></icon-component>
+                            Search
+                        </button-component>
+                    </div>
+                    <p>Icons integrated with buttons</p>
+                </div>
+            </div>
+            <div class="demo-item">
+                <h3>Available Icons</h3>
+                <p>Click <a href="icon-demo.html" target="_blank" style="color: var(--color-system-action-primary-default);">here</a> to see all available icons and usage examples.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Import all components -->
+    <script type="module" src="./my-element.js"></script>
+    <script type="module" src="./components/button-component.js"></script>
+    <script type="module" src="./components/input-component.js"></script>
+    <script type="module" src="./components/card-component.js"></script>
+    <script type="module" src="./components/modal-component.js"></script>
+    <script type="module" src="./components/tabs-component.js"></script>
+    <script type="module" src="./components/progress-component.js"></script>
+    <script type="module" src="./components/dropdown-component.js"></script>
+    <script type="module" src="./components/tooltip-component.js"></script>
+    <script type="module" src="./components/toggle-component.js"></script>
+    <script type="module" src="./components/alert-component.js"></script>
+    <script type="module" src="./components/icon-component.js"></script>
+    <script type="module" src="./components/gauge-component.js"></script>
+    <script type="module" src="./components/widget-component.js"></script>
+    <script type="module" src="./components/theme-switcher.js"></script>
+
+    <script>
+        // Modal demo functionality
+        document.getElementById('open-modal').addEventListener('click', () => {
+            document.getElementById('demo-modal').openModal();
+        });
+        
+        document.getElementById('close-modal').addEventListener('click', () => {
+            document.getElementById('demo-modal').open = false;
+        });
+
+        // Component event listeners for demo
+        document.addEventListener('button-click', (e) => {
+            console.log('Button clicked:', e.detail);
+        });
+
+        document.addEventListener('input-change', (e) => {
+            console.log('Input changed:', e.detail);
+        });
+
+        document.addEventListener('option-select', (e) => {
+            console.log('Option selected:', e.detail);
+        });
+
+        document.addEventListener('toggle-change', (e) => {
+            console.log('Toggle changed:', e.detail);
+        });
+
+        document.addEventListener('tab-change', (e) => {
+            console.log('Tab changed:', e.detail);
+        });
+
+        document.addEventListener('alert-dismiss', (e) => {
+            console.log('Alert dismissed:', e.detail);
+        });
+
+        document.addEventListener('theme-change', (e) => {
+            console.log('Theme changed to:', e.detail.theme);
+        });
+    </script>
+</body>
+</html>

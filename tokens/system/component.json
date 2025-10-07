@@ -1,0 +1,41 @@
+{
+  "component": {
+    "system": {
+      "button": {
+        "padding": {
+          "x": { "value": "{spacing.reference.scale.6}", "type": "spacing" },
+          "y": { "value": "{spacing.reference.scale.3}", "type": "spacing" }
+        },
+        "borderRadius": { "value": "{border.reference.radius.md}", "type": "borderRadius" },
+        "fontSize": { "value": "{typography.reference.fontSize.sm}", "type": "fontSize" },
+        "fontWeight": { "value": "{typography.reference.fontWeight.medium}", "type": "fontWeight" },
+        "borderWidth": { "value": "{border.reference.width.1}", "type": "borderWidth" }
+      },
+      "input": {
+        "padding": {
+          "x": { "value": "{spacing.reference.scale.3}", "type": "spacing" },
+          "y": { "value": "{spacing.reference.scale.3}", "type": "spacing" }
+        },
+        "borderRadius": { "value": "{border.reference.radius.md}", "type": "borderRadius" },
+        "fontSize": { "value": "{typography.reference.fontSize.sm}", "type": "fontSize" },
+        "borderWidth": { "value": "{border.reference.width.2}", "type": "borderWidth" }
+      },
+      "card": {
+        "padding": { "value": "{spacing.reference.scale.6}", "type": "spacing" },
+        "borderRadius": { "value": "{border.reference.radius.lg}", "type": "borderRadius" },
+        "borderWidth": { "value": "{border.reference.width.1}", "type": "borderWidth" },
+        "gap": { "value": "{spacing.reference.scale.4}", "type": "spacing" }
+      },
+      "modal": {
+        "padding": { "value": "{spacing.reference.scale.6}", "type": "spacing" },
+        "borderRadius": { "value": "{border.reference.radius.lg}", "type": "borderRadius" },
+        "maxWidth": { "value": "32rem", "type": "sizing" }
+      },
+      "alert": {
+        "padding": { "value": "{spacing.reference.scale.4}", "type": "spacing" },
+        "borderRadius": { "value": "{border.reference.radius.md}", "type": "borderRadius" },
+        "borderWidth": { "value": "{border.reference.width.1}", "type": "borderWidth" }
+      }
+    }
+  }
+}

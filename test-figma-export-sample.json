@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "collections": [
+    {
+      "id": "foundation",
+      "name": "Foundation",
+      "description": "Foundation design tokens including colors, typography, and spacing",
+      "modes": [
+        {
+          "id": "light",
+          "name": "Light",
+          "variables": {
+            "color/reference/blue/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/reference/white": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/background/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            }
+          }
+        },
+        {
+          "id": "dark",
+          "name": "Dark",
+          "variables": {
+            "color/reference/blue/600": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.1450980392156863,
+                "g": 0.38823529411764707,
+                "b": 0.9215686274509803,
+                "a": 1
+              }
+            },
+            "color/reference/white": {
+              "type": "COLOR",
+              "value": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              }
+            },
+            "color/system/background/primary": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.06666666666666667,
+                "g": 0.09411764705882353,
+                "b": 0.15294117647058825,
+                "a": 1
+              }
+            },
+            "color/system/action/primary/default": {
+              "type": "COLOR",
+              "value": {
+                "r": 0.23137254901960785,
+                "g": 0.5098039215686274,
+                "b": 0.9647058823529412,
+                "a": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

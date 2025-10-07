@@ -1,0 +1,24 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build:tokens": "node build-tokens.js",
+    "export:figma": "node figma-variables-export.js",
+    "build": "npm run build:tokens && npm run export:figma",
+    "dev": "http-server -p 3000 -c-1 -o",
+    "start": "http-server -p 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "lit": "^3.3.1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "style-dictionary": "^5.1.0"
+  }
+}

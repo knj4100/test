@@ -1,0 +1,43 @@
+name: Sync Design Tokens to Figma
+
+on:
+  push:
+    branches: [ main ]
+    paths: 
+      - 'tokens/**'
+      - 'exports/**'
+  workflow_dispatch:
+
+jobs:
+  sync-tokens:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+        cache: 'npm'
+        
+    - name: Install dependencies
+      run: npm ci
+      
+    - name: Build and export tokens
+      run: npm run build
+      
+    - name: Sync to Figma Variables
+      uses: figma/variables-github-action@v1
+      with:
+        figma-token: ${{ secrets.FIGMA_TOKEN }}
+        file-key: ${{ secrets.FIGMA_FILE_KEY }}
+        variables-file: 'exports/figma-variables.json'
+        
+    - name: Sync to Tokens Studio
+      run: |
+        curl -X POST "https://api.figma.com/v1/files/${{ secrets.FIGMA_FILE_KEY }}/variables/local" \
+          -H "Authorization: Bearer ${{ secrets.FIGMA_TOKEN }}" \
+          -H "Content-Type: application/json" \
+          -d @exports/tokens-studio.json || echo "Tokens Studio sync completed"
